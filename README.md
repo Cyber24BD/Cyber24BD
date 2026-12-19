@@ -12,11 +12,17 @@ I'm **Abid Shariar Sakib**, a software developer based in Bangladesh. I build pr
 
 ## Tech Stack
 
-**Languages**  
-`Go` `Python` `TypeScript` `JavaScript` `Kotlin` `PHP` `Rust` `HTML` `CSS`
+<p align="center"><b>Languages</b></p>
 
-**Frameworks & Tools**  
-`FastAPI` `Django` `Git` `GitHub Actions` `Linux`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,py,ts,js,kotlin,php,rust,html,css&theme=dark" alt="Go, Python, TypeScript, JavaScript, Kotlin, PHP, Rust, HTML, CSS" />
+</p>
+
+<p align="center"><b>Frameworks &amp; Tools</b></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=fastapi,django,git,githubactions,linux&theme=dark" alt="FastAPI, Django, Git, GitHub Actions, Linux" />
+</p>
 
 ## Selected Work
 
