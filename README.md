@@ -96,14 +96,6 @@
 
 ---
 
-## 🐍 **Contribution Snake**
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Cyber24BD/Cyber24BD/output/snake.svg" alt="Contribution Snake" />
-</div>
-
----
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&text=Thanks%20for%20Visiting!&fontSize=20&fontAlignY=70" alt="Footer" />
 
