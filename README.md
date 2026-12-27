@@ -190,15 +190,11 @@ Collect feedback, analyze failures, refine prompts and models, and continuously 
 
 ## GitHub Stats
 
-<details>
-<summary><b>Click to view GitHub stats</b></summary>
-<br/>
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Cyber24BD&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   <br/><br/>
   <img src="https://ghchart.rshah.org/2563eb/Cyber24BD" width="95%" alt="Contribution Graph" />
 </div>
-</details>
 
 ## Connect
 
